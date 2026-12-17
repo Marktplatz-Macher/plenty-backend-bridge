@@ -15,3 +15,7 @@ Diese Fassung ist bereinigt:
 - `PlentyBridge.fetchRest` akzeptiert nur relative Pfade der eigenen REST-API. Der Zugriffs-Token wird nie an fremde Server geschickt.
 
 Wichtig: Veröffentlichter Code läuft mit den Rechten jedes Nutzers, der die Seite öffnet. Code vor dem Veröffentlichen lesen oder prüfen lassen.
+
+## Lizenz
+
+Die Änderungen von Marktplatz-Macher sind proprietär: alle Rechte vorbehalten, Weitergabe und Verkauf durch Dritte sind nicht erlaubt. Der ursprüngliche Code von Felix Ries steht weiter unter der MIT-Lizenz. Details in [LICENSE.md](LICENSE.md).
