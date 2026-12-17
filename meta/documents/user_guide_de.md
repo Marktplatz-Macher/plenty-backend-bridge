@@ -1,4 +1,4 @@
-# Eigene Artikel-UI by felixries.de
+# Eigene Artikel-UI
 
 > **Achtung, nur für Administratoren.** Eine veröffentlichte Maske gilt sofort für alle Nutzer des Systems. Teste neue Fassungen zuerst in einem Testsystem. Ohne Gewähr und ohne Support.
 
